@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/api_server/:path*',
-        destination: `${process.env.NEXT_PUBLIC_RAILWAY_URL || 'https://saas-pulse-production.up.railway.app'}/api/:path*`, 
+        destination: `${process.env.NEXT_PUBLIC_RAILWAY_URL || 'https://saas-pulse-production-89ae344d.up.railway.app'}/api/:path*`, 
       },
     ];
   },
